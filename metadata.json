@@ -1,0 +1,6 @@
+{
+  "name": "ตลาดนัดรวมใจ",
+  "description": "ระบบจัดการแผงค้า ตารางลงชื่อเช่ารายวัน/เดือน/ปี สรุปรายได้แดชบอร์ดแบบเรียลไทม์ และแจ้งเตือนผ่าน LINE Notify สำหรับเจ้าของตลาด",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
